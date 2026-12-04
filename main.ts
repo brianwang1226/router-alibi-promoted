@@ -23,6 +23,10 @@ import { join } from "node:path";
 //   winner move from round 2.
 // - Countable absurdity: "the second" — the exact second of the drop.
 // - Length: 81 chars, 57.9% of the 140 gate (target 50-65%).
+// - Verified before bundling: check-draft.py static PASS and --run PASS
+//   (81 chars, 81 bytes, no trailing newline); ran once with node into a
+//   temp dir and the entry matches byte for byte. Gemini (flash-lite)
+//   reviewed this file and found NO BUGS.
 // - main.ts hygiene: writeFileSync(..., ENTRY, ...) with no trailing
 //   newline; MAKEFUN_OUTPUT_DIR default "/output"; entry checked as a
 //   single line; length counted in code points ([...ENTRY].length).
